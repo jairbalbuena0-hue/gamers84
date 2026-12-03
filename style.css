@@ -1,0 +1,697 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0d0d14;
+    color: white;
+    line-height: 1.6;
+}
+
+
+/* =====================
+   MENÚ
+===================== */
+
+header {
+    background: #151525;
+    padding: 15px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid #7b2cff;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #a855f7;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #a855f7;
+}
+
+
+/* =====================
+   GENERAL
+===================== */
+
+section {
+    padding: 80px 10%;
+}
+
+.titulo-seccion {
+    text-align: center;
+    font-size: 35px;
+    color: #a855f7;
+    margin-bottom: 10px;
+}
+
+.descripcion {
+    text-align: center;
+    color: #cccccc;
+    margin-bottom: 35px;
+}
+
+
+/* =====================
+   INICIO
+===================== */
+
+.inicio {
+    min-height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    background:
+        radial-gradient(circle, #3b0764, #0d0d14 70%);
+}
+
+.inicio-contenido {
+    max-width: 800px;
+}
+
+.inicio h1 {
+    font-size: 55px;
+    color: #a855f7;
+    margin-bottom: 20px;
+}
+
+.inicio p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   ESTADÍSTICAS
+========================= */
+
+.estadisticas {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    flex-wrap: wrap;
+
+    padding: 50px 10%;
+
+    background: rgba(20, 20, 35, 0.8);
+
+    border-top: 1px solid #7b2cff;
+    border-bottom: 1px solid #7b2cff;
+}
+
+.estadistica {
+    text-align: center;
+
+    min-width: 200px;
+
+    padding: 20px;
+
+    background: rgba(255, 255, 255, 0.04);
+
+    border-radius: 12px;
+
+    transition: 0.3s;
+}
+
+.estadistica:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 0 20px rgba(168, 85, 247, 0.4);
+}
+
+.estadistica h2 {
+    color: #c084fc;
+
+    font-size: 30px;
+}
+
+/* =====================
+   BOTONES
+===================== */
+
+.boton {
+    background: #7b2cff;
+    color: white;
+
+    border: none;
+
+    padding: 12px 22px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    text-decoration: none;
+
+    display: inline-block;
+
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background: #a855f7;
+    transform: scale(1.05);
+}
+
+
+/* =====================
+   JUEGOS
+===================== */
+
+#juegos {
+    background: #11111c;
+}
+
+.buscador {
+    width: 100%;
+    max-width: 500px;
+
+    display: block;
+
+    margin: 0 auto 35px;
+
+    padding: 15px;
+
+    background: #181827;
+
+    color: white;
+
+    border: 1px solid #7b2cff;
+
+    border-radius: 8px;
+}
+
+.contenedor-tarjetas {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(230px, 1fr));
+
+    gap: 25px;
+}
+
+.tarjeta {
+    background: #181827;
+
+    padding: 25px;
+
+    border-radius: 12px;
+
+    text-align: center;
+
+    border: 1px solid #2d2d45;
+
+    transition: 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+
+    border-color: #a855f7;
+
+    box-shadow:
+        0 0 20px rgba(168, 85, 247, 0.25);
+}
+
+.tarjeta h3 {
+    color: #a855f7;
+
+    margin-bottom: 15px;
+}
+
+.juego-icono {
+    font-size: 55px;
+
+    margin-bottom: 15px;
+}
+
+
+/* =====================
+   COMUNIDAD
+===================== */
+
+#comunidad {
+    background: #0d0d14;
+}
+
+.mensaje {
+    background: #181827;
+
+    padding: 20px;
+
+    margin-bottom: 15px;
+
+    border-left:
+        4px solid #a855f7;
+
+    border-radius: 8px;
+
+    word-break: break-word;
+}
+
+.mensaje h4 {
+    color: #a855f7;
+
+    font-size: 19px;
+}
+
+.mensaje .juego-mensaje {
+    color: #dddddd;
+
+    margin: 5px 0;
+}
+
+.mensaje small {
+    color: #999999;
+
+    display: block;
+
+    margin-top: 10px;
+}
+
+
+/* =====================
+   FORMULARIOS
+===================== */
+
+.formulario {
+    max-width: 600px;
+
+    margin: 40px auto;
+
+    padding: 30px;
+
+    background: #181827;
+
+    border-radius: 12px;
+}
+
+.formulario h3 {
+    text-align: center;
+
+    color: #a855f7;
+
+    margin-bottom: 20px;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+
+    padding: 13px;
+
+    margin-bottom: 15px;
+
+    background: #29293d;
+
+    color: white;
+
+    border: 1px solid transparent;
+
+    border-radius: 7px;
+
+    font-size: 16px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+
+    border-color: #a855f7;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.cargando {
+    text-align: center;
+
+    color: #aaaaaa;
+}
+
+
+/* =====================
+   EVENTOS
+===================== */
+
+#eventos {
+    background: #11111c;
+}
+
+
+/* =====================
+   NOTIFICACIÓN
+===================== */
+
+#notificacion {
+    position: fixed;
+
+    bottom: 20px;
+
+    right: 20px;
+
+    z-index: 3000;
+
+    display: none;
+
+    padding: 15px 20px;
+
+    background: #7b2cff;
+
+    color: white;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.4);
+}
+
+
+/* =====================
+   FOOTER
+===================== */
+
+footer {
+    text-align: center;
+
+    padding: 30px;
+
+    background: #08080d;
+
+    color: #999999;
+}
+
+footer h3 {
+    color: #a855f7;
+
+    margin-bottom: 10px;
+}
+
+
+/* =====================
+   RESPONSIVE
+===================== */
+
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    nav ul {
+        justify-content: center;
+
+        flex-wrap: wrap;
+
+        gap: 12px;
+    }
+
+    .inicio h1 {
+        font-size: 38px;
+    }
+
+    section {
+        padding: 60px 7%;
+    }
+
+}
+
+
+/* =========================
+   MODAL DE JUEGOS
+========================= */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 5000;
+    left: 0;
+    top: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.85);
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+.modal-contenido {
+    position: relative;
+
+    width: 100%;
+    max-width: 650px;
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    background: linear-gradient(145deg, #1d1230, #12121f);
+
+    border: 2px solid #a855f7;
+    border-radius: 20px;
+
+    padding: 40px;
+
+    box-shadow: 0 0 30px rgba(168, 85, 247, 0.6);
+
+    animation: aparecer 0.3s ease;
+}
+
+@keyframes aparecer {
+
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+}
+
+.cerrar-modal {
+    position: absolute;
+
+    right: 15px;
+    top: 15px;
+
+    width: 40px;
+    height: 40px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #7b2cff;
+    color: white;
+
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.cerrar-modal:hover {
+    background: #a855f7;
+}
+
+.info-juego {
+    text-align: center;
+}
+
+.info-juego h2 {
+    color: #c084fc;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.info-juego .icono-grande {
+    font-size: 80px;
+    margin-bottom: 20px;
+}
+
+.datos-juego {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(200px, 1fr));
+
+    gap: 15px;
+
+    margin-top: 25px;
+}
+
+.dato {
+    background: rgba(255, 255, 255, 0.05);
+
+    border: 1px solid #7b2cff;
+
+    padding: 15px;
+    border-radius: 10px;
+
+    text-align: left;
+}
+
+.dato strong {
+    color: #c084fc;
+
+    display: block;
+    margin-bottom: 5px;
+}
+
+.descripcion-juego {
+    color: #dddddd;
+
+    margin: 20px 0;
+    font-size: 17px;
+}
+
+/* =========================
+   FONDO GAMER ANIMADO
+========================= */
+
+.fondo-gamer {
+    position: fixed;
+    inset: 0;
+
+    overflow: hidden;
+
+    z-index: -1;
+
+    background: #0d0d14;
+}
+
+.circulo {
+    position: absolute;
+
+    width: 300px;
+    height: 300px;
+
+    border-radius: 50%;
+
+    filter: blur(100px);
+
+    opacity: 0.25;
+
+    animation: mover 12s infinite alternate;
+}
+
+.circulo1 {
+    background: #7b2cff;
+
+    top: 10%;
+    left: -100px;
+}
+
+.circulo2 {
+    background: #a855f7;
+
+    top: 50%;
+    right: -100px;
+
+    animation-delay: 3s;
+}
+
+.circulo3 {
+    background: #4c1d95;
+
+    bottom: -100px;
+    left: 40%;
+
+    animation-delay: 6s;
+}
+
+@keyframes mover {
+    from {
+        transform: translate(0, 0);
+    }
+
+    to {
+        transform: translate(100px, 80px);
+    }
+}
+
+
+/* =========================
+   EFECTO DE TARJETAS
+========================= */
+
+.tarjeta {
+    position: relative;
+
+    overflow: hidden;
+}
+
+.tarjeta::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -100%;
+
+    width: 100%;
+    height: 100%;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255,255,255,0.08),
+            transparent
+        );
+
+    transition: 0.6s;
+}
+
+.tarjeta:hover::before {
+    left: 100%;
+}
+
+
+/* =========================
+   TEXTO CON EFECTO NEÓN
+========================= */
+
+.logo,
+.inicio h1 {
+    text-shadow:
+        0 0 10px rgba(168, 85, 247, 0.6),
+        0 0 20px rgba(168, 85, 247, 0.3);
+}

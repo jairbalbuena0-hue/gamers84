@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GAMERS 84 | Juegos</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+    <!-- MENÚ -->
+
+    <header>
+
+        <div class="logo">
+            🎮 GAMERS 84
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">🏠 Inicio</a></li>
+                <li><a href="juegos.html">🎮 Juegos</a></li>
+                <li><a href="comunidad.html">👥 Comunidad</a></li>
+                <li><a href="torneos.html">🏆 Torneos</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <!-- JUEGOS -->
+
+    <main>
+
+        <section id="juegos">
+
+            <h1 class="titulo-seccion">
+                🎮 Juegos Populares
+            </h1>
+
+            <p class="descripcion">
+                Conoce algunos de los juegos favoritos
+                de nuestra comunidad.
+            </p>
+
+
+            <input
+                type="text"
+                id="buscadorJuegos"
+                class="buscador"
+                placeholder="🔍 Buscar un juego..."
+            >
+
+
+            <div class="contenedor-tarjetas">
+
+
+                <!-- EA SPORTS FC -->
+
+                <div class="tarjeta juego">
+
+                    <div class="juego-icono">⚽</div>
+
+                    <h3>EA SPORTS FC</h3>
+
+                    <p>
+                        Fútbol competitivo y partidos
+                        con amigos.
+                    </p>
+
+                    <br>
+
+                    <button
+                        class="boton"
+                        onclick="abrirJuego('fc')"
+                    >
+                        Ver información
+                    </button>
+
+                </div>
+
+
+                <!-- FORTNITE -->
+
+                <div class="tarjeta juego">
+
+                    <div class="juego-icono">🎯</div>
+
+                    <h3>Fortnite</h3>
+
+                    <p>
+                        Acción y partidas en equipo.
+                    </p>
+
+                    <br>
+
+                    <button
+                        class="boton"
+                        onclick="abrirJuego('fortnite')"
+                    >
+                        Ver información
+                    </button>
+
+                </div>
+
+
+                <!-- ROCKET LEAGUE -->
+
+                <div class="tarjeta juego">
+
+                    <div class="juego-icono">🚗</div>
+
+                    <h3>Rocket League</h3>
+
+                    <p>
+                        Fútbol con vehículos y velocidad.
+                    </p>
+
+                    <br>
+
+                    <button
+                        class="boton"
+                        onclick="abrirJuego('rocket')"
+                    >
+                        Ver información
+                    </button>
+
+                </div>
+
+
+                <!-- MINECRAFT -->
+
+                <div class="tarjeta juego">
+
+                    <div class="juego-icono">⛏️</div>
+
+                    <h3>Minecraft</h3>
+
+                    <p>
+                        Construcción y aventuras.
+                    </p>
+
+                    <br>
+
+                    <button
+                        class="boton"
+                        onclick="abrirJuego('minecraft')"
+                    >
+                        Ver información
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- MODAL -->
+
+    <div id="modalJuego" class="modal">
+
+        <div class="modal-contenido">
+
+            <button
+                class="cerrar-modal"
+                onclick="cerrarJuego()"
+            >
+                ✕
+            </button>
+
+            <div id="contenidoJuego"></div>
+
+        </div>
+
+    </div>
+
+
+    <footer>
+
+        <h3>🎮 GAMERS 84</h3>
+
+        <p>© 2026</p>
+
+    </footer>
+
+
+    <script type="module" src="script.js"></script>
+
+</body>
+
+</html>

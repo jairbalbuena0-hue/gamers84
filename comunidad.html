@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GAMERS 84 | Comunidad</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+    <header>
+
+        <div class="logo">
+            🎮 GAMERS 84
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">🏠 Inicio</a></li>
+                <li><a href="juegos.html">🎮 Juegos</a></li>
+                <li><a href="comunidad.html">👥 Comunidad</a></li>
+                <li><a href="torneos.html">🏆 Torneos</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <section id="comunidad">
+
+            <h1 class="titulo-seccion">
+                👥 Comunidad GAMERS 84
+            </h1>
+
+            <p class="descripcion">
+                Comparte mensajes y encuentra otros jugadores.
+            </p>
+
+
+            <!-- FORMULARIO -->
+
+            <div class="formulario">
+
+                <h3>Publicar mensaje</h3>
+
+                <form id="formComunidad">
+
+                    <input
+                        type="text"
+                        id="nombre"
+                        placeholder="Tu nombre o apodo"
+                        maxlength="30"
+                        required
+                    >
+
+
+                    <select id="juego" required>
+
+                        <option value="">
+                            Selecciona un juego
+                        </option>
+
+                        <option>EA SPORTS FC</option>
+                        <option>Fortnite</option>
+                        <option>Rocket League</option>
+                        <option>Minecraft</option>
+
+                    </select>
+
+
+                    <textarea
+                        id="comentario"
+                        rows="5"
+                        maxlength="250"
+                        placeholder="Escribe tu mensaje..."
+                        required
+                    ></textarea>
+
+
+                    <button type="submit" class="boton">
+
+                        Publicar mensaje
+
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- MENSAJES -->
+
+            <div id="listaMensajes">
+
+                <p class="cargando">
+                    Cargando mensajes...
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <h3>🎮 GAMERS 84</h3>
+
+        <p>© 2026</p>
+
+    </footer>
+
+
+    <script type="module" src="script.js"></script>
+
+    <div id="notificacion"></div>
+
+</body>
+
+</html>

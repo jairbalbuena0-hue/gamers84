@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GAMERS 84 | Torneos</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+    <header>
+
+        <div class="logo">
+            🎮 GAMERS 84
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">🏠 Inicio</a></li>
+                <li><a href="juegos.html">🎮 Juegos</a></li>
+                <li><a href="comunidad.html">👥 Comunidad</a></li>
+                <li><a href="torneos.html">🏆 Torneos</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <section id="eventos">
+
+            <h1 class="titulo-seccion">
+                🏆 Torneos y Eventos
+            </h1>
+
+            <p class="descripcion">
+                Participa en las próximas actividades de GAMERS 84.
+            </p>
+
+
+            <div class="contenedor-tarjetas">
+
+
+                <!-- TORNEO FC -->
+
+                <div class="tarjeta">
+
+                    <h3>
+                        🏆 Torneo EA SPORTS FC
+                    </h3>
+
+                    <p>
+                        Demuestra tus habilidades contra
+                        otros jugadores.
+                    </p>
+
+                    <br>
+
+                    <button
+                        class="boton"
+                        onclick="seleccionarEvento('Torneo EA SPORTS FC')"
+                    >
+                        Inscribirme
+                    </button>
+
+                </div>
+
+
+                <!-- PARTIDAS LIBRES -->
+
+                <div class="tarjeta">
+
+                    <h3>
+                        🎮 Partidas Libres
+                    </h3>
+
+                    <p>
+                        Conoce jugadores y disfruta
+                        partidas con la comunidad.
+                    </p>
+
+                    <br>
+
+                    <button
+                        class="boton"
+                        onclick="seleccionarEvento('Partidas Libres')"
+                    >
+                        Inscribirme
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- FORMULARIO -->
+
+            <div class="formulario">
+
+                <h3>Inscripción a torneos</h3>
+
+                <form id="formEvento">
+
+                    <input
+                        type="text"
+                        id="nombreEvento"
+                        placeholder="Tu nombre completo"
+                        required
+                    >
+
+
+                    <select id="eventoSeleccionado" required>
+
+                        <option value="">
+                            Selecciona un torneo
+                        </option>
+
+                        <option>
+                            Torneo EA SPORTS FC
+                        </option>
+
+                        <option>
+                            Partidas Libres
+                        </option>
+
+            </div>
+
+                    </select>
+
+
+                    <input
+                        type="text"
+                        id="grupo"
+                        placeholder="Tu grupo"
+                        required
+                    >
+
+
+                    <button type="submit" class="boton">
+
+                        Enviar inscripción
+
+                    </button>
+
+                </form>
+
+            </div>
+
+<!-- TABLA DE RANKING -->
+<div class="formulario">
+    <h3>🏆 Tabla de Ranking</h3>
+
+    <select id="filtroTorneoRanking">
+        <option value="Todos">Todos los torneos</option>
+        <option value="Torneo EA SPORTS FC">Torneo EA SPORTS FC</option>
+        <option value="Partidas Libres">Partidas Libres</option>
+    </select>
+
+    <div id="listaRanking">
+        <p class="cargando">Cargando ranking...</p>
+    </div>
+</div>
+
+<!-- REGISTRAR PUNTOS -->
+<div class="formulario">
+    <h3>Registrar puntos en ranking</h3>
+    <form id="formRanking">
+        <input type="text" id="jugadorRanking" placeholder="Nombre o apodo del jugador" required>
+        
+        <select id="torneoRanking" required>
+            <option value="">Selecciona un torneo</option>
+            <option>Torneo EA SPORTS FC</option>
+            <option>Partidas Libres</option>
+        </select>
+
+        <input type="text" id="grupoRanking" placeholder="Grupo (ej. 4A)" required>
+        <input type="number" id="puntosRanking" placeholder="Puntos ganados (ej. 3)" required>
+
+        <button type="submit" class="boton">Guardar puntaje</button>
+    </form>
+</div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <h3>🎮 GAMERS 84</h3>
+
+        <p>© 2026</p>
+
+    </footer>
+
+    <div id="notificacion"></div>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+
+</html>
